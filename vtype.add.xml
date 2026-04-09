@@ -1,0 +1,17 @@
+<additional>
+    <vTypeDistribution id="flota_taller1">
+        
+        <vType id="auto_sedan" vClass="passenger" guiShape="passenger/sedan" 
+               color="blue" accel="2.6" decel="4.5" sigma="0.5" length="4.5" 
+               probability="0.05"/>
+
+        <vType id="bus_urbano" vClass="bus" guiShape="bus" 
+               color="red" accel="1.2" decel="4.0" sigma="0.5" length="12.0" 
+               probability="0.25"/>
+
+        <vType id="moto_rapida" vClass="motorcycle" guiShape="motorcycle" 
+               color="green" accel="5.0" decel="7.0" sigma="0.7" length="2.0" 
+               probability="0.70"/>
+
+    </vTypeDistribution>
+</additional>
